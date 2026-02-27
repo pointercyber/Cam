@@ -1,0 +1,5 @@
+{
+  "name": "Traffic Guard AI",
+  "description": "Real-time traffic rule detection and violation monitoring using AI-powered vision.",
+  "requestFramePermissions": ["camera"]
+}
